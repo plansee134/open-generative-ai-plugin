@@ -1,0 +1,9 @@
+{
+  "name": "open-generative-ai",
+  "version": "1.0.0",
+  "description": "Generate AI images, videos, audio and lip-sync from Claude Code using the Open Generative AI studio's 600+ models (via Muapi).",
+  "author": { "name": "Open Generative AI plugin" },
+  "homepage": "https://github.com/Anil-matcha/Open-Generative-AI",
+  "license": "MIT",
+  "keywords": ["image", "video", "audio", "generative-ai", "muapi", "mcp"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "open-generative-ai-marketplace",
+  "description": "Open Generative AI as a Claude Code plugin: image, video, audio and lip-sync generation.",
+  "owner": {
+    "name": "Open Generative AI plugin"
+  },
+  "plugins": [
+    {
+      "name": "open-generative-ai",
+      "source": "./",
+      "description": "Generate AI images, videos, audio and lip-sync from Claude Code (Open Generative AI / Muapi)."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "open-generative-ai": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/index.mjs"],
+      "env": {
+        "MUAPI_API_KEY": "${MUAPI_API_KEY}"
+      }
+    }
+  }
+}
